@@ -1,0 +1,14 @@
+build/
+Debug/
+Release/
+.settings/
+.project
+.cproject
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.su
